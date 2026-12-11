@@ -1,0 +1,6 @@
+{
+  "name": "RoleBench",
+  "description": "Local-first, human-in-the-loop Job Search & Application Copilot for Full-Stack Developers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
